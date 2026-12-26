@@ -1,0 +1,9 @@
+*
+!.gitignore
+!README.md
+!TEST-PLAN.md
+!scripts/
+!scripts/check-wheel.sh
+!screenshots/
+!screenshots/base.png
+!screenshots/local.png
