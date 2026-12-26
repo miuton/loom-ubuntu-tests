@@ -1,4 +1,8 @@
-# Telegram Loom on Ubuntu — short chat scroll check
+# Telegram Loom on Ubuntu — Linux regression checks
+
+[Swift 6.2.4 incremental build metadata on Linux](PRIORS.md) · [GNOME test plan](TEST-PLAN.md)
+
+## Short chat scrolling
 
 A community regression test for [telegram-macos #3995](https://github.com/TelegramMessenger/telegram-macos/pull/3995). The upstream fix by Jevga22 prevents an unconsumed wheel event from being handed back to a short chat until the stack overflows.
 

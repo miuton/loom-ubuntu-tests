@@ -7,3 +7,5 @@
 !screenshots/
 !screenshots/base.png
 !screenshots/local.png
+!PRIORS.md
+!scripts/check-priors.py
